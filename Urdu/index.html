@@ -1,1 +1,145 @@
 
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اردو لرننگ ڈیش بورڈ - Wighral Education</title>
+    
+    <meta name="description" content="بچوں کے لیے اردو سیکھنے کا پلیٹ فارم۔ حروفِ تہجی، جوڑ توڑ، ذخیرہ الفاظ اور بنیادی اردو قواعد کی مشق کریں۔">
+    <meta name="keywords" content="Urdu Learning, Kids Urdu, Huroof e Tahaji, Urdu Grammar, Urdu Practice, Wighral Education">
+
+    <!-- گوگل فونٹ (جمیل نوری نستعلیق / نوٹو نستعلیق اردو) بہتر پڑھائی کے لیے -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4NHR43XLF6"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-4NHR43XLF6');
+    </script>
+    
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body { 
+            font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', sans-serif; 
+            text-align: center; 
+            padding: 40px 15px; 
+            background: #f8f9fa; 
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        h1 { 
+            color: #1e4620; 
+            font-size: 30px;
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+        p {
+            font-size: 17px;
+            margin-bottom: 25px;
+            color: #495057;
+            line-height: 2;
+        }
+        .intro-text {
+            max-width: 600px; 
+            margin: 5px auto 30px auto; 
+            line-height: 2.1; 
+            color: #495057; 
+            padding: 0 15px; 
+            text-align: center;
+        }
+        /* بٹنوں کو ایک کے نیچے ایک اور خوبصورت دکھانے کے لیے کنٹینر */
+        .btn-container {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+        }
+        /* بٹن کا نیا سائز اور لُک جو موبائل اور ڈیسک ٹاپ پر واضح نظر آئے گا */
+        .nav-btn { 
+            width: 90%; 
+            max-width: 550px; 
+            padding: 16px 24px; 
+            cursor: pointer; 
+            font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', sans-serif;
+            font-size: 19px; 
+            font-weight: bold;
+            border-radius: 10px; 
+            border: none; 
+            background: #198754; /* اردو کے لیے خوبصورت سبز رنگ */
+            color: white; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: 0.2s ease-in-out;
+            line-height: 1.8;
+        }
+        /* ڈیسک ٹاپ پر ماؤس لے جانے کا ایفیکٹ */
+        @media (hover: hover) {
+            .nav-btn:hover { 
+                background: #157347; 
+                transform: translateY(-2px);
+                box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+            }
+        }
+        /* موبائل پر ٹچ کرنے کا ایفیکٹ */
+        .nav-btn:active {
+            transform: scale(0.98);
+            background: #146c43;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>اردو لرننگ ڈیش بورڈ</h1>
+    
+    <p>نئی فل اسکرین ونڈو میں کھولنے کے لیے نیچے دیے گئے کسی بھی سبق کا انتخاب کریں:</p>
+
+    <p class="intro-text">
+        وگھرال ایجوکیشن (Wighral Education) کے اردو لرننگ ڈیش بورڈ میں خوش آمدید۔ یہ ڈیجیٹل پلیٹ فارم خاص طور پر بچوں اور اسکول کے طلباء کے لیے تیار کیا گیا ہے تاکہ وہ دلچسپ مشقوں کے ذریعے اردو حروفِ تہجی، الفاظ سازی اور بنیادی اردو قواعد پر عبور حاصل کر سکیں۔
+    </p>
+        
+    <div class="btn-container">
+        <!-- بنیادی اسباق -->
+        <button class="nav-btn" onclick="openFullscreen('urdu-huroof.html')">بچوں کے لیے اردو حروفِ تہجی</button>
+        <button class="nav-btn" onclick="openFullscreen('urdu-shakal.html')">حروف کی چھوٹی اور بڑی اشکال</button>
+        <button class="nav-btn" onclick="openFullscreen('urdu-musawate.html')">مصوتے اور دو چشمی ھ والے حروف</button>
+        <button class="nav-btn" onclick="openFullscreen('urdu-jor-tor.html')">حروف کا جوڑ توڑ (الفاظ سازی)</button>
+        <button class="nav-btn" onclick="openFullscreen('urdu-khali-jagah.html')">خالی جگہ پُر کریں (حروف کی پہچان)</button>
+
+        <!-- روزمرہ الفاظ اور معلومات -->
+        <button class="nav-btn" onclick="openFullscreen('urdu-jism-ke-hisse.html')">جسم کے حصوں کے نام</button>
+        <button class="nav-btn" onclick="openFullscreen('urdu-hafta-din.html')">ہفتے کے دنوں کے نام</button>
+        <button class="nav-btn" onclick="openFullscreen('urdu-maheene.html')">سال کے مہینوں کے نام</button>
+        <button class="nav-btn" onclick="openFullscreen('urdu-rang.html')">رنگوں کے نام</button>
+        <button class="nav-btn" onclick="openFullscreen('urdu-phal-sabzi.html')">پھلوں اور سبزیوں کے نام</button>
+        <button class="nav-btn" onclick="openFullscreen('urdu-janwar-parinde.html')">جانوروں اور پرندوں کے نام</button>
+        <button class="nav-btn" onclick="openFullscreen('urdu-ginti.html')">اردو گنتی (ایک سے سو تک)</button>
+
+        <!-- قواعد اور ذخیرہ الفاظ (اسکول طلباء کے لیے) -->
+        <button class="nav-btn" onclick="openFullscreen('urdu-alfaz-mutazad.html')">الفاظ متضاد (الٹ الفاظ)</button>
+        <button class="nav-btn" onclick="openFullscreen('urdu-wahid-jama.html')">واحد اور جمع</button>
+        <button class="nav-btn" onclick="openFullscreen('urdu-muzakkar-muannas.html')">مذکر اور مؤنث</button>
+        <button class="nav-btn" onclick="openFullscreen('urdu-afal.html')">روزمرہ کے افعال (کام والے الفاظ)</button>
+        <button class="nav-btn" onclick="openFullscreen('urdu-peshay.html')">مختلف پیشے اور افراد</button>
+        <button class="nav-btn" onclick="openFullscreen('urdu-gharelu-ashya.html')">گھریلو اشیاء کے نام</button>
+        <button class="nav-btn" onclick="openFullscreen('urdu-muhawrat.html')">اردو محاورات اور ضرب الامثال</button>
+    </div>
+    
+    <script>
+        function openFullscreen(fileName) {
+            window.open(fileName, '_blank', 'width=' + screen.width + ',height=' + screen.height + ',resizable=yes,scrollbars=yes');
+        }
+    </script>
+</body>
+</html>
