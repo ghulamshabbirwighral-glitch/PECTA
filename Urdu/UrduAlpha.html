@@ -2,25 +2,22 @@
 <html lang="ur" dir="rtl">
 <head>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-4NHR43XLF6"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-4NHR43XLF6');
-</script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-4NHR43XLF6');
+    </script>
 
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4161884478253651" crossorigin="anonymous"></script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4161884478253651" crossorigin="anonymous"></script>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     
     <title>اردو حروفِ تہجی کارڈز لرننگ</title>
     <style>
         body { font-family: 'Noto Nastaliq Urdu', 'Arial', sans-serif; background-color: #f9f9f9; padding: 10px; margin: 0; }
-        
         .page { width: 95%; max-width: 1200px; margin: 0 auto; background-color: white; border: 1px solid #ccc; padding: 15px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
-        
-        /* ٹاپ انسٹرکشن ٹیکسٹ کی اسٹائلنگ */
         .game-instruction {
             font-size: 18px;
             font-weight: bold;
@@ -34,18 +31,14 @@
             justify-content: center;
             gap: 6px;
         }
-
         .line-set { display: flex; flex-wrap: wrap; justify-content: center; margin-bottom: 20px; }
         .letter-box { border: 2px solid #ddd; padding: 10px; border-radius: 10px; text-align: center; width: 130px; margin: 10px; background: white; transition: transform 0.2s; }
         .capital { font-size: 38px; font-weight: bold; display: block; color: #000; line-height: 1.5; }
         .small { font-size: 18px; color: #555; display: block; line-height: 1.6; }
         .img-box { width: 80px; height: 80px; margin-top: 5px; object-fit: contain; }
         .empty-img-space { width: 80px; height: 80px; margin: 5px auto 0 auto; display: block; }
-        
-        /* وائس بٹن کی اسٹائلنگ اور اینیمیشن */
         .voice-btn { cursor: pointer; background: none; border: none; font-size: 24px; margin-top: 5px; transition: transform 0.1s; display: inline-block; }
         .voice-btn:active { transform: scale(0.8); }
-
         @media (min-height: 600px) {
             .game-instruction { font-size: 22px; margin-bottom: 25px; }
         }
@@ -55,7 +48,6 @@
 
 <div class="page">
     <p class="game-instruction">سیکھنے کے لیے 🔊 دبائیں</p>
-    
     <div id="mainPage"></div>
 </div>
 
@@ -68,7 +60,6 @@
         "م", "ن", "و", "ہ", "ھ", "ء", "ی", "ے"
     ];
 
-    // صرف وہی تصاویر جو آپ کی موجودہ لسٹ سے میچ کرتی ہیں؛ باقی کے لیے null (خالی)
     const images = {
         "ا": null,
         "ب": null,
@@ -100,7 +91,7 @@
         "ک": "kite.png",
         "گ": "goat.png",
         "ل": "lion.png",
-        "م": "fish.png",
+        "م": null,
         "ن": "nest.png",
         "و": null,
         "ہ": "hat.png",
@@ -169,7 +160,7 @@
 
         const imgFile = images[char];
         const imgHtml = imgFile
-            ? `<img src="images/${imgFile}" class="img-box" alt="${words[char]}" onerror="this.replaceWith(Object.assign(document.createElement('span'), {className: 'empty-img-space'}))">`
+            ? `<img src="images/${imgFile}" class="img-box" alt="${words[char]}" onerror="this.style.border='2px dashed red'">`
             : `<span class="empty-img-space"></span>`;
 
         div.innerHTML = `
